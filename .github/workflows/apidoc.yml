@@ -3,8 +3,15 @@ name: API Documentation
 on:
   workflow_dispatch:
 
+permissions: {}
+
 jobs:
   apidoc:
-    uses: bearsunday/BEAR.ApiDoc/.github/workflows/apidoc.yml@1.x
+    # The called workflow deploys the generated docs to GitHub Pages.
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    uses: bearsunday/BEAR.ApiDoc/.github/workflows/apidoc.yml@9036b9a1be104a950dcc093f4a7d4111e2f3a000 # 1.x
     with:
-      format: 'html,openapi,llms'
+      format: "html,openapi,llms"
