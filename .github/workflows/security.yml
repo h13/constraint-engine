@@ -3,6 +3,9 @@ name: Security
 on:
   workflow_dispatch:
 
+permissions:
+  contents: read
+
 jobs:
   taint-analysis:
     name: Psalm Taint Analysis

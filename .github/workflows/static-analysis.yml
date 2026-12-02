@@ -3,6 +3,9 @@ name: Static Analysis
 on:
   workflow_dispatch:
 
+permissions:
+  contents: read
+
 jobs:
   static-analysis-phpstan:
     name: Static Analysis with PHPStan
