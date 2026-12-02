@@ -70,3 +70,6 @@ jobs:
           DB_DSN: "pgsql:host=localhost;dbname=constraint_engine_test"
           DB_USER: app
           DB_PASS: secret
+
+  actionlint:
+    uses: h13/.github/.github/workflows/ci-actionlint.yml@c807de1510e8d223f352555ddcbf6a1a78fe51eb # v3.1.0
