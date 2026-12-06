@@ -4931,22 +4931,23 @@
         },
         {
             "name": "bear/devtools",
-            "version": "1.5.0",
+            "version": "1.6.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/bearsunday/BEAR.DevTools.git",
-                "reference": "d682d324f5291d07964eccd65eda53e07afa5802"
+                "reference": "ff5a67b4f99ef3b5b6a36a4a1e6f978727741724"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/bearsunday/BEAR.DevTools/zipball/d682d324f5291d07964eccd65eda53e07afa5802",
-                "reference": "d682d324f5291d07964eccd65eda53e07afa5802",
+                "url": "https://api.github.com/repos/bearsunday/BEAR.DevTools/zipball/ff5a67b4f99ef3b5b6a36a4a1e6f978727741724",
+                "reference": "ff5a67b4f99ef3b5b6a36a4a1e6f978727741724",
                 "shasum": ""
             },
             "require": {
                 "bear/app-meta": "^1.8",
-                "bear/resource": "^1.31",
+                "bear/resource": "^1.37",
                 "ext-curl": "*",
+                "koriym/file-upload": "^1.0.1",
                 "koriym/php-server": "^1.0",
                 "php": "^8.2",
                 "ray/aop": "^2.18.0",
@@ -4990,10 +4991,10 @@
             "description": "Development tools for BEAR.Sunday: Halo resource inspector, HTTP resource client and hypermedia workflow testing",
             "support": {
                 "issues": "https://github.com/bearsunday/BEAR.DevTools/issues",
-                "source": "https://github.com/bearsunday/BEAR.DevTools/tree/1.5.0"
+                "source": "https://github.com/bearsunday/BEAR.DevTools/tree/1.6.0"
             },
-            "time": "2026-11-11T07:04:28+00:00",
-            "published-time": "2026-11-11T07:07:28+00:00"
+            "time": "2026-11-26T15:30:56+00:00",
+            "published-time": "2026-11-26T15:33:44+00:00"
         },
         {
             "name": "bear/security",
