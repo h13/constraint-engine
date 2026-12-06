@@ -721,16 +721,16 @@
         },
         {
             "name": "bear/sunday",
-            "version": "1.9.1",
+            "version": "1.10.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/bearsunday/BEAR.Sunday.git",
-                "reference": "83b1c418c2892bb938f3aab57440c9b7cf28a19b"
+                "reference": "4b86e1ba9d19805a5fa303f6e3959d5c73ff140e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/bearsunday/BEAR.Sunday/zipball/83b1c418c2892bb938f3aab57440c9b7cf28a19b",
-                "reference": "83b1c418c2892bb938f3aab57440c9b7cf28a19b",
+                "url": "https://api.github.com/repos/bearsunday/BEAR.Sunday/zipball/4b86e1ba9d19805a5fa303f6e3959d5c73ff140e",
+                "reference": "4b86e1ba9d19805a5fa303f6e3959d5c73ff140e",
                 "shasum": ""
             },
             "require": {
@@ -779,9 +779,10 @@
             ],
             "support": {
                 "issues": "https://github.com/bearsunday/BEAR.Sunday/issues",
-                "source": "https://github.com/bearsunday/BEAR.Sunday/tree/1.9.1"
+                "source": "https://github.com/bearsunday/BEAR.Sunday/tree/1.10.0"
             },
-            "time": "2026-09-03T23:11:25+00:00"
+            "time": "2026-11-25T16:25:13+00:00",
+            "published-time": "2026-11-25T16:38:35+00:00"
         },
         {
             "name": "doctrine/deprecations",
