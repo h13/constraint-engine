@@ -41,7 +41,7 @@ class QuickRecorderTest extends TestCase
             ->method('add')
             ->with(
                 user_id: 'default',
-                session_id: $this->isType('string'),
+                session_id: $this->isString(),
                 task_context: 'SF項目設計',
                 ai_proposal: 'Textフィールド',
                 human_final: 'LongTextArea',
@@ -94,7 +94,7 @@ class QuickRecorderTest extends TestCase
             ->method('add')
             ->with(
                 user_id: 'default',
-                session_id: $this->isType('string'),
+                session_id: $this->isString(),
                 task_context: 'セッションコンテキスト',
                 ai_proposal: 'A',
                 human_final: 'B',
