@@ -580,16 +580,16 @@
         },
         {
             "name": "bear/resource",
-            "version": "1.36.1",
+            "version": "1.37.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/bearsunday/BEAR.Resource.git",
-                "reference": "f360bf993201e3b07e67355857416730f14670f3"
+                "reference": "2d7f9a5f6470901c4059dc3cca5abd926dce3b3e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/bearsunday/BEAR.Resource/zipball/f360bf993201e3b07e67355857416730f14670f3",
-                "reference": "f360bf993201e3b07e67355857416730f14670f3",
+                "url": "https://api.github.com/repos/bearsunday/BEAR.Resource/zipball/2d7f9a5f6470901c4059dc3cca5abd926dce3b3e",
+                "reference": "2d7f9a5f6470901c4059dc3cca5abd926dce3b3e",
                 "shasum": ""
             },
             "require": {
@@ -614,7 +614,7 @@
                 "bear/devtools": "^1.0",
                 "koriym/json-schema-faker": "^0.3.1",
                 "koriym/php-server": "^1.0",
-                "phpunit/phpunit": "^11.0",
+                "phpunit/phpunit": "^11.5",
                 "ray/compiler": "^1.13",
                 "webmozart/assert": "^2.0"
             },
@@ -656,10 +656,10 @@
             ],
             "support": {
                 "issues": "https://github.com/bearsunday/BEAR.Resource/issues",
-                "source": "https://github.com/bearsunday/BEAR.Resource/tree/1.36.1"
+                "source": "https://github.com/bearsunday/BEAR.Resource/tree/1.37.0"
             },
-            "time": "2026-11-18T03:12:30+00:00",
-            "published-time": "2026-11-18T03:18:24+00:00"
+            "time": "2026-11-26T14:40:10+00:00",
+            "published-time": "2026-11-26T14:43:41+00:00"
         },
         {
             "name": "bear/streamer",
