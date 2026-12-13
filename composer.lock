@@ -3436,16 +3436,16 @@
         },
         {
             "name": "ray/di",
-            "version": "2.24.0",
+            "version": "2.25.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/ray-di/Ray.Di.git",
-                "reference": "83a077ef416d9ec09b99bce23d817c25f91a8cfe"
+                "reference": "fa4d2280ddc9b7a57cdfca5c4da4b4885aaf829c"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/ray-di/Ray.Di/zipball/83a077ef416d9ec09b99bce23d817c25f91a8cfe",
-                "reference": "83a077ef416d9ec09b99bce23d817c25f91a8cfe",
+                "url": "https://api.github.com/repos/ray-di/Ray.Di/zipball/fa4d2280ddc9b7a57cdfca5c4da4b4885aaf829c",
+                "reference": "fa4d2280ddc9b7a57cdfca5c4da4b4885aaf829c",
                 "shasum": ""
             },
             "require": {
@@ -3494,10 +3494,10 @@
             ],
             "support": {
                 "issues": "https://github.com/ray-di/Ray.Di/issues",
-                "source": "https://github.com/ray-di/Ray.Di/tree/2.24.0"
+                "source": "https://github.com/ray-di/Ray.Di/tree/2.25.0"
             },
-            "time": "2026-11-21T22:26:14+00:00",
-            "published-time": "2026-11-21T22:26:53+00:00"
+            "time": "2026-12-01T15:17:32+00:00",
+            "published-time": "2026-12-01T15:22:21+00:00"
         },
         {
             "name": "ray/input-query",
