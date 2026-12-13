@@ -1630,7 +1630,8 @@
                 "issues": "https://github.com/koriym/Koriym.SemanticLogger/issues",
                 "source": "https://github.com/koriym/Koriym.SemanticLogger/tree/0.9.0"
             },
-            "time": "2026-08-12T12:58:19+00:00"
+            "time": "2026-08-12T12:58:19+00:00",
+            "published-time": "2026-08-12T12:58:36+00:00"
         },
         {
             "name": "marc-mabe/php-enum",
@@ -4932,16 +4933,16 @@
         },
         {
             "name": "bear/devtools",
-            "version": "1.6.0",
+            "version": "1.6.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/bearsunday/BEAR.DevTools.git",
-                "reference": "ff5a67b4f99ef3b5b6a36a4a1e6f978727741724"
+                "reference": "13557fecc3817e3d01c742d70ae44dcbd089cb37"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/bearsunday/BEAR.DevTools/zipball/ff5a67b4f99ef3b5b6a36a4a1e6f978727741724",
-                "reference": "ff5a67b4f99ef3b5b6a36a4a1e6f978727741724",
+                "url": "https://api.github.com/repos/bearsunday/BEAR.DevTools/zipball/13557fecc3817e3d01c742d70ae44dcbd089cb37",
+                "reference": "13557fecc3817e3d01c742d70ae44dcbd089cb37",
                 "shasum": ""
             },
             "require": {
@@ -4992,10 +4993,10 @@
             "description": "Development tools for BEAR.Sunday: Halo resource inspector, HTTP resource client and hypermedia workflow testing",
             "support": {
                 "issues": "https://github.com/bearsunday/BEAR.DevTools/issues",
-                "source": "https://github.com/bearsunday/BEAR.DevTools/tree/1.6.0"
+                "source": "https://github.com/bearsunday/BEAR.DevTools/tree/1.6.1"
             },
-            "time": "2026-11-26T15:30:56+00:00",
-            "published-time": "2026-11-26T15:33:44+00:00"
+            "time": "2026-12-01T12:57:57+00:00",
+            "published-time": "2026-12-01T12:59:25+00:00"
         },
         {
             "name": "bear/security",
